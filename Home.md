@@ -1,0 +1,1 @@
+See [https://www.exponentiallydigital.com/automating-jira-sprints/](https://www.exponentiallydigital.com/automating-jira-sprints/) for further information.
